@@ -1,0 +1,2 @@
+bc7eb9848c60284d8cbbe49bafb7a8000ba559bf8a890a8a9940eec52784c7bb  vi-vbot-v17-int8.tzf
+696d72d02556594662ac4e4d59ffb7abba5550eb3144d7b073df03ad2bdc2486  vi-vbot-v17-qat.tzf
